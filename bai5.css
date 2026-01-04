@@ -1,0 +1,13 @@
+.form-container{
+    text-align: center;
+}
+.tieude {
+    color: #1e90ff;
+}
+.bai {
+    border: 1px solid #1e90ff;;
+}
+.button{
+    background-color: #1e90ff;
+    color: white;
+}

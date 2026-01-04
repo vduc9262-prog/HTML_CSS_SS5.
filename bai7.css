@@ -1,0 +1,28 @@
+.main-container {
+    text-align: center;
+}
+.section {
+    color: blue;
+}
+.title {
+    color: blue;
+}
+.subtitle {
+}
+.section {
+}
+.title {
+    color: #1e90ff;
+}
+.b1 {
+    color: red;
+}
+.b2 {
+    font-style: italic;
+}
+.b3 {
+    text-decoration: underline;
+}
+.b4 {
+    font-weight: bold;
+}
