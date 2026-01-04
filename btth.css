@@ -35,10 +35,7 @@
         cursor: pointer;
       }
 
-      .services li::before {
-        content: "🦷 ";
-      }
-
+      
       .services li:hover {
         color: #0284c7;
       }
@@ -64,4 +61,5 @@
         font-size: 32px;
         font-weight: 900;
         background-color: #0284c7;
+
       }
